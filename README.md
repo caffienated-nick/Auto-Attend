@@ -1,6 +1,6 @@
-#AUTO-ATTEND
+# AUTO-ATTEND
 
-##QR Code Based Attendance Management System
+## QR Code Based Attendance Management System
 
 A Python-based Attendance Management System that uses **QR code scanning** to automatically mark student attendance, generate attendance reports, and notify parents via WhatsApp.
 
